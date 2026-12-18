@@ -3,5 +3,5 @@
    Example: https://your-reserved-share.share.zrok.io
 */
 window.PHOTOS_CONFIG = {
-  API_BASE_URL: 'https://PASTE-YOUR-TAB-BACKEND-URL-HERE'
+  API_BASE_URL: 'https://2n63w19ywl61.share.zrok.io'
 };
